@@ -10,11 +10,11 @@
 <main>
 <a class="brand" href="./">COBRA GAINS</a>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated December 25, 2026</p>
+<p class="muted">Last updated December 28, 2026</p>
 
 <div class="card">
 <p><strong>Your training log stays on your iPhone</strong>, and in your own private iCloud account if you turn on sync. There are no ads, analytics or tracking.</p>
-<p>Two optional features use our server, and both are in TestFlight beta versions only for now. An <strong>account</strong> saves your profile and badges. <a href="#account">See what it saves</a>. <strong>AI Coach</strong> writes training plans and reviews. If you agree to use it, some of your workout data is sent to OpenAI to write your plan or review. <a href="#ai-coach">See exactly what's sent</a>.</p>
+<p>Two optional features use our server, and both are in TestFlight beta versions only for now. An <strong>account</strong> saves your profile and badges. <a href="#account">See what it saves</a>. <strong>AI Coach</strong> writes a free assessment, training plans and reviews. If you agree to use it, some of your workout data is sent to OpenAI to write them. Photos are sent only if you pick them for the assessment and agree separately. <a href="#ai-coach">See exactly what's sent</a>.</p>
 </div>
 
 <h2>Your workouts</h2>
@@ -32,27 +32,31 @@
 <li>The username you pick and the profile picture you add, if any. Location and camera details are removed from the picture before it's sent</li>
 <li>Your strength or consistency goal: the exercise, starting weight, target, reps and date</li>
 <li>The badges you earn: the name, the set or week that earned it and the date</li>
+<li>A record that you've had your free assessment: the time, result and cost, but not your answers, photos or results</li>
 </ul>
 <p><strong>What it never saves:</strong> your workout log, routines, notes, pain flags, progress photos, body weight, body weight goals and Apple Health data. Exercise names you make up are saved only if you set a goal or earn a badge with one.</p>
-<p>Other users can't see your profile. We use this data only to show your profile and bring it back on a new iPhone. It's stored in the United States by Supabase, which may briefly log technical details such as your IP address to run and protect the service. We don't sell it, use it for advertising or send it to OpenAI.</p>
-<p><strong>Deleting your account:</strong> in the app, open Profile, then Delete account. This removes your profile, picture, goal and badges from our server right away, and cancels the link with your Apple Account when possible. If it can't, the app tells you how to remove it in iPhone Settings. Server backups may hold a copy for a short time before they expire. Signing out or deleting your account doesn't remove anything from your iPhone or iCloud.</p>
+<p>Other users can't see your profile. We use this data only to show your profile, bring it back on a new iPhone and give each account one free assessment. It's stored in the United States by Supabase, which may briefly log technical details such as your IP address to run and protect the service. We don't sell it, use it for advertising or send it to OpenAI.</p>
+<p><strong>Deleting your account:</strong> in the app, open Profile, then Delete account. This removes your profile, picture, goal and badges from our server right away, unlinks your account from the assessment record, and cancels the link with your Apple Account when possible. If it can't, the app tells you how to remove it in iPhone Settings. Server backups may hold a copy for a short time before they expire. Signing out or deleting your account doesn't remove anything from your iPhone or iCloud.</p>
 
 <h2 id="ai-coach">AI Coach (optional, beta versions only)</h2>
-<p>AI Coach is off until you agree to share data in the app. After that, data is sent only when you ask for a training plan or a weekly review. It goes through our server to OpenAI, which writes the reply.</p>
+<p>AI Coach is off until you agree to share data in the app. After that, data is sent only when you ask for an assessment, a training plan or a weekly review. It goes through our server to OpenAI, which writes the reply.</p>
 <p><strong>What's sent:</strong></p>
 <ul>
 <li>Your goal, training days, workout length and equipment</li>
 <li>Built-in exercises you logged in the last 8 weeks: weight, reps, reps left in reserve and how many days ago</li>
-<li>The built-in exercises, sets and rep ranges in your routines</li>
+<li>For a plan or review: the built-in exercises, sets and rep ranges in your routines</li>
+<li>For the assessment: your answers to its questions, such as experience, the muscles you want to bring up, a target lift, what gets in your way and how you like to be coached</li>
+<li>For the assessment, only if you choose to: up to 5 photos of yourself</li>
 </ul>
-<p><strong>What's never sent:</strong> notes, pain flags, progress photos, body weight, Apple Health data, your name, routine names and custom exercises.</p>
-<p><strong>What our server keeps:</strong> a random ID and a public security key for your copy of the app, plus the time, type, result and cost of each AI Coach request. We use these to confirm requests come from the real app and to enforce limits. We don't save your workout data or the replies on our server. Our server is hosted in the United States by Supabase, which may briefly log technical details such as your IP address to run and protect the service.</p>
-<p><strong>What OpenAI keeps:</strong> OpenAI may keep requests and replies for up to 30 days to check for misuse, or longer if the law requires it. By default, OpenAI doesn't use this data to train its models. See <a href="https://platform.openai.com/docs/guides/your-data">how OpenAI handles this data</a>.</p>
-<p>To stop sharing, go to Plan, then AI Coach, then What's shared, and tap Stop Sharing. Nothing more is sent after that. We don't sell this data or use it for advertising.</p>
+<p><strong>Assessment photos:</strong> these are optional, only for people 18 and older, and need your agreement on their own screen. Only photos you pick there are sent. Your iPhone shrinks them and removes location and camera details first. They pass through our server to OpenAI, which checks they're suitable and uses them to write your assessment. Our server doesn't save them. We don't use them to identify you, and the app doesn't keep a copy after your assessment is ready.</p>
+<p><strong>What's never sent:</strong> notes, pain flags, saved progress photos (unless you pick the same picture for the assessment), body weight, Apple Health data, your name, routine names and custom exercises.</p>
+<p><strong>What our server keeps:</strong> a random ID and a public security key for your copy of the app, plus the time, type, result and cost of each AI Coach request. We use these to confirm requests come from the real app and to enforce limits. If you subscribe to CobraGains Pro, we also keep Apple's ID for your subscription, which plan it is, and its dates, to unlock Pro. We never see your payment details. We don't save your workout data, answers, photos or the replies on our server. Our server is hosted in the United States by Supabase, which may briefly log technical details such as your IP address to run and protect the service.</p>
+<p><strong>What OpenAI keeps:</strong> OpenAI may keep requests, including photos, and replies for up to 30 days to check for misuse, or longer if the law requires it. By default, OpenAI doesn't use this data to train its models. See <a href="https://platform.openai.com/docs/guides/your-data">how OpenAI handles this data</a>.</p>
+<p>To stop sharing, go to Coach, then What's shared, and tap Stop Sharing. Nothing more is sent after that. Your finished assessment stays on your iPhone until you delete it. We don't sell this data or use it for advertising.</p>
 <p>AI Coach replies can be wrong. They're general fitness suggestions, not medical advice.</p>
 
 <h2>Progress photos</h2>
-<p>Progress photos stay on your iPhone only. The app never uploads them, and they're left out of your iPhone's iCloud and computer backups, so they can't be restored if your iPhone is lost or replaced. The app only reads the photos you pick, and stores a copy with location and camera details removed. Deleting a photo in the app removes the app's copy; your Photos library isn't changed.</p>
+<p>Progress photos stay on your iPhone only. The app never uploads them on its own. The only way one leaves your iPhone is if you pick the same picture for the <a href="#ai-coach">assessment</a>. They're left out of your iPhone's iCloud and computer backups, so they can't be restored if your iPhone is lost or replaced. The app only reads the photos you pick, and stores a copy with location and camera details removed. Deleting a photo in the app removes the app's copy; your Photos library isn't changed.</p>
 <p>Photo comparisons run on your iPhone when you choose Analyze Photos. If you mark the edges yourself, those points are saved with the photos on your iPhone.</p>
 
 <h2>Apple Health</h2>
@@ -63,10 +67,10 @@
 
 <h2>Deleting your data</h2>
 <p>Deleting the app removes everything it stored on your iPhone. It doesn't delete your account: do that first in Profile, or sign in again later to do it. To delete the app's iCloud data, open the Settings app, tap your name, then iCloud, then Manage Account Storage, and choose CobraGains.</p>
-<p>If you've used AI Coach, deleting the app or stopping sharing doesn't remove the request records on our server. They aren't linked to your account and don't include your name, email or workouts, so we can't tell which records are yours. Contact us with any questions.</p>
+<p>If you've used AI Coach, deleting the app or stopping sharing doesn't remove the request records on our server. They don't include your name, email or workouts. Only the free assessment's record is linked to your account, until you delete the account. Contact us with any questions.</p>
 
 <h2>Children</h2>
-<p>CobraGains isn't directed at children, and accounts and AI Coach aren't for anyone under 13. We don't knowingly collect data from children.</p>
+<p>CobraGains isn't directed at children, and accounts and AI Coach aren't for anyone under 13. Assessment photos are only for people 18 and older. We don't knowingly collect data from children.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
